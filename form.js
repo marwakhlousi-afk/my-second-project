@@ -4,12 +4,38 @@ const form = document.querySelector(".card-form");
 const questionInput = document.querySelector("#question");
 const answerInput = document.querySelector("#answer");
 const tagInput = document.querySelector("#tag");
+// Select character counters
+const questionCounter = document.querySelector("#question-counter");
+const answerCounter = document.querySelector("#answer-counter");
 
-// Form submission
+// Character counter function
+function updateCounter(input, counter) {
+  const maxLength = 150;
+  const remainingCharacters = maxLength - input.value.length;
+
+  counter.textContent = `${remainingCharacters} characters remaining`;
+}
+
+// Listen to question input
+questionInput.addEventListener("input", () => {
+  updateCounter(questionInput, questionCounter);
+});
+
+// Listen to answer input
+answerInput.addEventListener("input", () => {
+  updateCounter(answerInput, answerCounter);
+});
+
+// Initial counter values
+updateCounter(questionInput, questionCounter);
+updateCounter(answerInput, answerCounter);
+// Reset character counters
+updateCounter(questionInput, questionCounter);
+updateCounter(answerInput, answerCounter);
+
 form.addEventListener("submit", (event) => {
   event.preventDefault();
 
-  // Read input values
   const question = questionInput.value;
   const answer = answerInput.value;
   const tag = tagInput.value;
@@ -28,31 +54,7 @@ form.addEventListener("submit", (event) => {
   answerElement.textContent = answer;
   tagElement.textContent = tag;
 
-  // Select character counters
-  const questionCounter = document.querySelector("#question-counter");
-  const answerCounter = document.querySelector("#answer-counter");
-
-  // Character counter function
-  function updateCounter(input, counter) {
-    const maxLength = 150;
-    const remainingCharacters = maxLength - input.value.length;
-
-    counter.textContent = `${remainingCharacters} characters remaining`;
-  }
-
-  // Listen to question input
-  questionInput.addEventListener("input", () => {
-    updateCounter(questionInput, questionCounter);
-  });
-
-  // Listen to answer input
-  answerInput.addEventListener("input", () => {
-    updateCounter(answerInput, answerCounter);
-  });
-
-  // Initial counter values
-  updateCounter(questionInput, questionCounter);
-  updateCounter(answerInput, answerCounter);
+  // Form submission
 
   // Set button properties
   button.textContent = "Show Answer";
@@ -111,8 +113,4 @@ form.addEventListener("submit", (event) => {
 
   // Clear the form
   form.reset();
-
-  // Reset character counters
-  updateCounter(questionInput, questionCounter);
-  updateCounter(answerInput, answerCounter);
 });
