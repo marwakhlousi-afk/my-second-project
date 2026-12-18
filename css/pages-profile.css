@@ -57,7 +57,9 @@
   font-size: var(--fs-500);
   font-weight: 600;
   cursor: pointer;
-  transition: background-color 0.2s ease, border-color 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease;
 }
 
 .profile__button-wrapper button:hover {
@@ -79,4 +81,34 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+}
+
+/* Light Mode */
+:root {
+  --background-color: white;
+  --text-color: black;
+  --section-background: #f5f5f5;
+}
+
+/* Body */
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  transition:
+    background-color 0.3s,
+    color 0.3s;
+}
+
+/* Dark Mode */
+body.dark-mode {
+  --background-color: #222222;
+  --text-color: white;
+  --section-background: #333333;
+}
+
+/* Profile and Settings */
+.profile,
+.settings {
+  background-color: var(--section-background);
+  color: var(--text-color);
 }

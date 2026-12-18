@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Add New Card</title>
+
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./form.js" defer></script>
+  </head>
+  <body>
+    <header class="create-header">
+      <h1>Add New Card</h1>
+    </header>
+
+    <main>
+      <h2>Quiz App</h2>
+      <form class="card-form">
+        <fieldset>
+          <label for="question" class="New">Your question</label>
+          <textarea
+            id="question"
+            class="text-area-text"
+            maxlength="150"
+            required
+          ></textarea
+          ><br />
+          <p id="question-counter">150 characters remaining</p>
+
+          <label for="answer" class="New">Your answer</label>
+          <textarea
+            id="answer"
+            class="text-area-text"
+            maxlength="150"
+            required
+          ></textarea
+          ><br />
+          <p id="answer-counter">150 characters remaining</p>
+
+          <label for="tag" class="New">Tag</label>
+          <input type="text" class="input-1" id="tag" required /><br />
+
+          <button type="submit" class="button-submit">Submit</button>
+        </fieldset>
+      </form>
+
+      <footer class="footer">
+        <a href="index.html" class="footer__link1">
+          <img class="footer__icon" src="./assets/home.png" alt="home" />
+        </a>
+        <a href="bookmark.html" class="footer__link1">
+          <img
+            class="footer__icon"
+            src="./assets/bookmark_transparent.png"
+            alt="bookmark"
+          />
+        </a>
+        <a href="profile.html" class="footer__link1 footer__link--active">
+          <img
+            class="footer__icon"
+            src="./assets/profile_filled.png"
+            alt="profile"
+          />
+        </a>
+        <a href="form.html" class="footer__link1">
+          <img
+            class="footer__icon"
+            src="./assets/business_16093259.png"
+            alt="form"
+          />
+        </a>
+      </footer>
+    </main>
+  </body>
+</html>

@@ -1,3 +1,6 @@
+.hidden {
+  display: none;
+}
 .question-card__icon {
   position: absolute;
   height: 36px;
@@ -24,7 +27,9 @@
   font-weight: 600;
   cursor: pointer;
   box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
-  transition: background-color 0.2s ease, transform 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .question-card__button:hover {

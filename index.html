@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <link rel="stylesheet" href="./styles.css" />
+    <script src="./index.js" defer></script>
   </head>
   <body>
     <header>
@@ -14,6 +15,7 @@
     <main>
       <section class="question-card">
         <img
+          id="bookmark-1"
           class="question-card__icon"
           src="./assets/bookmark.png"
           alt="bookmark"
@@ -22,7 +24,7 @@
           What property flips the axes of flexbox
         </h2>
         <button class="question-card__button">show answer</button>
-        <p class="question-card__answer"></p>
+        <p class="question-card__answer hidden">Flex-direction</p>
         <div class="question-card__tags">
           <div class="question-card__tag">#html</div>
           <div class="question-card__tag">#css</div>
@@ -31,6 +33,7 @@
       </section>
       <section class="question-card">
         <img
+          id="bookmark-2"
           class="question-card__icon question-card__icon--active"
           src="./assets/bookmark_filled.png"
           alt="bookmark filled"
@@ -45,6 +48,7 @@
       </section>
       <section class="question-card">
         <img
+          id="bookmark-3"
           class="question-card__icon"
           src="./assets/bookmark.png"
           alt="bookmark"
@@ -78,6 +82,13 @@
       </a>
       <a href="profile.html" class="footer__link">
         <img class="footer__icon" src="./assets/profile.png" alt="profile" />
+      </a>
+      <a href="form.html" class="footer__link">
+        <img
+          class="footer__icon"
+          src="./assets/business_16093259.png"
+          alt="form"
+        />
       </a>
     </footer>
   </body>
